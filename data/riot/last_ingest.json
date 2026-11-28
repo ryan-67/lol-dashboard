@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-11-28T18:05:13.639721+00:00",
+  "ran_at": "2026-11-28T23:35:21.032692+00:00",
   "lookback_days": 14,
   "schedule_rows": 489,
   "new_games": 0,
@@ -8,5 +8,5 @@
   "gap_fill_targets": 0,
   "gap_fill_still_open": 0,
   "supplement_rows": 8700,
-  "player_cache_rows": 110
+  "player_cache_rows": 90
 }
