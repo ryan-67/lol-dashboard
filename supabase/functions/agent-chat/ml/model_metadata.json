@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-05T02:52:39.595193+00:00",
+  "exported_at": "2026-12-05T13:36:20.288366+00:00",
   "algo": "xgboost",
   "inference_mode": "logistic_linear_v1",
   "model_file": "series_model.json",
