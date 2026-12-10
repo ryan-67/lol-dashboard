@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-09T18:09:31.088797+00:00",
+  "exported_at": "2026-12-10T07:59:21.914670+00:00",
   "algo": "xgboost",
   "inference_mode": "logistic_linear_v1",
   "model_file": "series_model.json",
@@ -9,17 +9,17 @@
     "2025-01-12",
     "2026-11-14"
   ],
-  "feature_count": 847,
+  "feature_count": 863,
   "walk_forward_metrics": {
     "aggregate": {
-      "log_loss": 0.6493265025284184,
-      "brier": 0.2229486664588171,
-      "accuracy": 0.6651604934183606
+      "log_loss": 0.6488940429696047,
+      "brier": 0.2227646017542481,
+      "accuracy": 0.6575595642051729
     },
     "baseline_aggregate": {
-      "log_loss": 0.7153138817314767,
-      "brier": 0.24918440897972338,
-      "accuracy": 0.6018082761061998
+      "log_loss": 0.715313881731477,
+      "brier": 0.24918440897972335,
+      "accuracy": 0.6018082761061999
     },
     "beats_baseline": true,
     "holdout_weeks": 20,
