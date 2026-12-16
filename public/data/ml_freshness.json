@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-15T05:11:23.490302+00:00",
+  "generatedAt": "2026-12-16T02:35:26.644613+00:00",
   "retrainOutcome": "success",
   "oeDataThrough": "2026-12-06",
-  "modelExportedAt": "2026-12-15T05:11:21.589909+00:00",
+  "modelExportedAt": "2026-12-16T02:35:24.730692+00:00",
   "modelHoldoutEnd": "2026-11-14",
   "oeAheadOfModelDays": 22,
   "note": "Team Elo + player ratings only update when ML retrain commits successfully. OE shards can advance while model artifacts stay frozen if retrain soft-fails. Static site reads public/data/*; agent-chat needs supabase functions deploy."
