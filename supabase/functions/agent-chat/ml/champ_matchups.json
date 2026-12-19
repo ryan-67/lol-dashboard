@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:07:13.097229+00:00",
+  "generatedAt": "2026-12-18T23:57:05.189754+00:00",
   "methodology": "Same-role matrix: direct-lane champ-vs-champ win rate + avg GD@15 delta, min 6 meetings. Draft-order reconstruction uses OE's firstPick flag + the standard competitive ban/pick slot pattern to recover true reveal order (not column order) for the counter-pick validation. Cross-role lift validates hand-curated archetype tag interactions against realized win rates, not assumed.",
   "sameRoleMatchups": {
     "top": {
@@ -502,8 +502,8 @@
           "avgGd15Delta": 511.7
         },
         "Ornn": {
-          "games": 38,
-          "winrate": 55.3,
+          "games": 39,
+          "winrate": 56.4,
           "avgGd15Delta": 2227.1
         },
         "Gragas": {
@@ -754,8 +754,8 @@
           "avgGd15Delta": -1075.8
         },
         "Renekton": {
-          "games": 38,
-          "winrate": 44.7,
+          "games": 39,
+          "winrate": 43.6,
           "avgGd15Delta": -2227.1
         },
         "Gnar": {
@@ -3154,8 +3154,8 @@
           "avgGd15Delta": -261.4
         },
         "Annie": {
-          "games": 13,
-          "winrate": 38.5,
+          "games": 14,
+          "winrate": 35.7,
           "avgGd15Delta": -540.8
         },
         "Ryze": {
@@ -4107,8 +4107,8 @@
           "avgGd15Delta": 444.4
         },
         "Sylas": {
-          "games": 13,
-          "winrate": 61.5,
+          "games": 14,
+          "winrate": 64.3,
           "avgGd15Delta": 540.8
         },
         "Azir": {
@@ -4727,8 +4727,8 @@
           "avgGd15Delta": -133.5
         },
         "Ziggs": {
-          "games": 10,
-          "winrate": 50.0,
+          "games": 11,
+          "winrate": 54.5,
           "avgGd15Delta": 877.3
         },
         "Varus": {
@@ -5241,8 +5241,8 @@
           "avgGd15Delta": 278.6
         },
         "Kalista": {
-          "games": 10,
-          "winrate": 50.0,
+          "games": 11,
+          "winrate": 45.5,
           "avgGd15Delta": -877.3
         },
         "Miss Fortune": {
@@ -7174,9 +7174,9 @@
     }
   },
   "counterPickSignal": {
-    "sampleGames": 8928,
+    "sampleGames": 8930,
     "gamesWithAnyCounterPick": 2658,
-    "gamesWithZeroCounterPicks": 6270,
+    "gamesWithZeroCounterPicks": 6272,
     "winrateWithAnyCounterPick": 54.6,
     "winrateWithZeroCounterPicks": 48.0,
     "note": "counterRate = share of a team's picks that matched the same-role matrix's definition of a favorable (>=55% WR, min sample) response to the enemy's most recently revealed champion at pick time (true reconstructed draft order, not column order). Zero-inflated distribution (landing >=1 matrix-defined counter is uncommon), so split is 'any counter-pick' vs 'none', gated at 40 games minimum before trusting the split. This is a retrospective correlation, NOT yet wired into the trained model as a feature \u2014 doing so safely requires a walk-forward (prior-games-only) version of the matchup matrix to avoid leakage, same discipline as region_elo.py's Elo lookups.",
@@ -7188,7 +7188,7 @@
       "defenderTag": "cc_heavy",
       "label": "Mobility escapes hard-CC/engage",
       "status": "validated",
-      "gamesWithCondition": 6622,
+      "gamesWithCondition": 6624,
       "winrateWithCondition": 50.0,
       "gamesWithout": 195,
       "winrateWithout": 53.8,
@@ -7199,7 +7199,7 @@
       "defenderTag": "engage",
       "label": "Mobility escapes engage comps",
       "status": "validated",
-      "gamesWithCondition": 6411,
+      "gamesWithCondition": 6413,
       "winrateWithCondition": 50.2,
       "gamesWithout": 406,
       "winrateWithout": 48.3,
@@ -7210,18 +7210,18 @@
       "defenderTag": "burst",
       "label": "Tanks blunt burst-heavy comps",
       "status": "validated",
-      "gamesWithCondition": 4370,
+      "gamesWithCondition": 4371,
       "winrateWithCondition": 49.6,
       "gamesWithout": 1808,
       "winrateWithout": 48.2,
-      "liftPp": 1.5
+      "liftPp": 1.4
     },
     {
       "attackerTag": "poke",
       "defenderTag": "dive",
       "label": "Poke checks dive comps before they close",
       "status": "validated",
-      "gamesWithCondition": 6769,
+      "gamesWithCondition": 6771,
       "winrateWithCondition": 49.6,
       "gamesWithout": 446,
       "winrateWithout": 50.7,
