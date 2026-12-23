@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T20:48:27.804128+00:00",
+  "generatedAt": "2026-12-23T09:13:40.664740+00:00",
   "championsCurated": 172,
   "primaryRoleValidation": {
     "checked": 123,
@@ -56,7 +56,7 @@
         ],
         "empiricalPrimaryRole": "adc",
         "roleShift": false,
-        "totalGames": 288
+        "totalGames": 287
       },
       {
         "champion": "Shen",
@@ -192,7 +192,7 @@
           "curatedLaneBully": true,
           "empiricalLaneBully": false,
           "vsRoleMedianGd15": 40.5,
-          "games": 240
+          "games": 239
         },
         {
           "champion": "Cassiopeia",
@@ -234,7 +234,7 @@
           "curatedLaneBully": true,
           "empiricalLaneBully": false,
           "vsRoleMedianGd15": 32.0,
-          "games": 317
+          "games": 316
         },
         {
           "champion": "Kennen",
@@ -409,7 +409,7 @@
           "curatedLate": false,
           "empiricalLateGameScaler": true,
           "scalingCurve": "early",
-          "games": 427
+          "games": 426
         },
         {
           "champion": "Leona",
@@ -479,7 +479,7 @@
           "curatedEarly": true,
           "empiricalFrontLoaded": false,
           "scalingCurve": "early",
-          "games": 511
+          "games": 510
         },
         {
           "champion": "Ashe",
@@ -514,7 +514,7 @@
           "curatedEarly": false,
           "empiricalFrontLoaded": true,
           "scalingCurve": "mid",
-          "games": 240
+          "games": 239
         },
         {
           "champion": "Draven",
@@ -549,7 +549,7 @@
           "curatedEarly": false,
           "empiricalFrontLoaded": true,
           "scalingCurve": "mid",
-          "games": 317
+          "games": 316
         },
         {
           "champion": "Karma",
@@ -577,7 +577,7 @@
           "curatedEarly": true,
           "empiricalFrontLoaded": false,
           "scalingCurve": "early",
-          "games": 427
+          "games": 426
         },
         {
           "champion": "Leona",
@@ -614,7 +614,7 @@
         "defenderTag": "cc_heavy",
         "label": "Mobility escapes hard-CC/engage",
         "status": "validated",
-        "gamesWithCondition": 6624,
+        "gamesWithCondition": 6622,
         "winrateWithCondition": 50.0,
         "gamesWithout": 195,
         "winrateWithout": 53.8,
@@ -625,7 +625,7 @@
         "defenderTag": "engage",
         "label": "Mobility escapes engage comps",
         "status": "validated",
-        "gamesWithCondition": 6413,
+        "gamesWithCondition": 6411,
         "winrateWithCondition": 50.2,
         "gamesWithout": 406,
         "winrateWithout": 48.3,
@@ -636,18 +636,18 @@
         "defenderTag": "burst",
         "label": "Tanks blunt burst-heavy comps",
         "status": "validated",
-        "gamesWithCondition": 4371,
+        "gamesWithCondition": 4370,
         "winrateWithCondition": 49.6,
         "gamesWithout": 1808,
         "winrateWithout": 48.2,
-        "liftPp": 1.4
+        "liftPp": 1.5
       },
       {
         "attackerTag": "poke",
         "defenderTag": "dive",
         "label": "Poke checks dive comps before they close",
         "status": "validated",
-        "gamesWithCondition": 6771,
+        "gamesWithCondition": 6769,
         "winrateWithCondition": 49.6,
         "gamesWithout": 446,
         "winrateWithout": 50.7,
