@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T16:15:29.684727+00:00",
+  "generatedAt": "2026-12-29T01:03:44.604264+00:00",
   "methodology": "Same-role matrix: direct-lane champ-vs-champ win rate + avg GD@15 delta, min 6 meetings. Draft-order reconstruction uses OE's firstPick flag + the standard competitive ban/pick slot pattern to recover true reveal order (not column order) for the counter-pick validation. Cross-role lift validates hand-curated archetype tag interactions against realized win rates, not assumed.",
   "sameRoleMatchups": {
     "top": {
@@ -77,7 +77,7 @@
         "Gwen": {
           "games": 22,
           "winrate": 50.0,
-          "avgGd15Delta": -375.3
+          "avgGd15Delta": -393.2
         },
         "Twisted Fate": {
           "games": 7,
@@ -199,7 +199,7 @@
         "Varus": {
           "games": 9,
           "winrate": 44.4,
-          "avgGd15Delta": -1158.6
+          "avgGd15Delta": -864.5
         },
         "Malphite": {
           "games": 6,
@@ -241,7 +241,7 @@
         "Ornn": {
           "games": 176,
           "winrate": 46.0,
-          "avgGd15Delta": 1075.8
+          "avgGd15Delta": 1067.9
         },
         "Aurora": {
           "games": 67,
@@ -751,7 +751,7 @@
         "Rumble": {
           "games": 176,
           "winrate": 54.0,
-          "avgGd15Delta": -1075.8
+          "avgGd15Delta": -1067.9
         },
         "Renekton": {
           "games": 38,
@@ -1028,7 +1028,7 @@
         "K'Sante": {
           "games": 22,
           "winrate": 50.0,
-          "avgGd15Delta": 375.3
+          "avgGd15Delta": 393.2
         }
       },
       "Akali": {
@@ -1228,7 +1228,7 @@
         "Gnar": {
           "games": 9,
           "winrate": 55.6,
-          "avgGd15Delta": 1158.6
+          "avgGd15Delta": 864.5
         }
       },
       "Sylas": {
@@ -1527,7 +1527,7 @@
         "Qiyana": {
           "games": 13,
           "winrate": 53.8,
-          "avgGd15Delta": -655.1
+          "avgGd15Delta": -613.8
         },
         "Dr. Mundo": {
           "games": 6,
@@ -2061,7 +2061,7 @@
         "Trundle": {
           "games": 20,
           "winrate": 55.0,
-          "avgGd15Delta": 552.6
+          "avgGd15Delta": 568.9
         },
         "Poppy": {
           "games": 7,
@@ -2355,7 +2355,7 @@
         "Naafiri": {
           "games": 26,
           "winrate": 30.8,
-          "avgGd15Delta": -1006.0
+          "avgGd15Delta": -1001.8
         },
         "Maokai": {
           "games": 23,
@@ -2442,7 +2442,7 @@
         "Skarner": {
           "games": 26,
           "winrate": 69.2,
-          "avgGd15Delta": 1006.0
+          "avgGd15Delta": 1001.8
         },
         "Pantheon": {
           "games": 50,
@@ -2646,7 +2646,7 @@
         "Lee Sin": {
           "games": 20,
           "winrate": 45.0,
-          "avgGd15Delta": -552.6
+          "avgGd15Delta": -568.9
         }
       },
       "Zed": {
@@ -2690,7 +2690,7 @@
         "Nocturne": {
           "games": 13,
           "winrate": 46.2,
-          "avgGd15Delta": 655.1
+          "avgGd15Delta": 613.8
         },
         "Naafiri": {
           "games": 10,
@@ -2885,7 +2885,7 @@
         "Azir": {
           "games": 42,
           "winrate": 47.6,
-          "avgGd15Delta": 1.5
+          "avgGd15Delta": -32.6
         },
         "Ahri": {
           "games": 63,
@@ -3007,7 +3007,7 @@
         "Locke": {
           "games": 28,
           "winrate": 53.6,
-          "avgGd15Delta": -761.8
+          "avgGd15Delta": -661.0
         },
         "Cassiopeia": {
           "games": 24,
@@ -3265,7 +3265,7 @@
         "LeBlanc": {
           "games": 6,
           "winrate": 50.0,
-          "avgGd15Delta": -627.3
+          "avgGd15Delta": -421.2
         },
         "Cassiopeia": {
           "games": 21,
@@ -3511,7 +3511,7 @@
         "Aurora": {
           "games": 42,
           "winrate": 52.4,
-          "avgGd15Delta": -1.5
+          "avgGd15Delta": 32.6
         },
         "Yone": {
           "games": 80,
@@ -3794,7 +3794,7 @@
         "Akali": {
           "games": 6,
           "winrate": 50.0,
-          "avgGd15Delta": 627.3
+          "avgGd15Delta": 421.2
         },
         "Cassiopeia": {
           "games": 7,
@@ -3878,7 +3878,7 @@
         "Annie": {
           "games": 80,
           "winrate": 53.8,
-          "avgGd15Delta": 392.3
+          "avgGd15Delta": 403.1
         },
         "Sylas": {
           "games": 7,
@@ -4074,7 +4074,7 @@
         "Ryze": {
           "games": 80,
           "winrate": 46.2,
-          "avgGd15Delta": -392.3
+          "avgGd15Delta": -403.1
         },
         "Orianna": {
           "games": 36,
@@ -4370,7 +4370,7 @@
         "Orianna": {
           "games": 28,
           "winrate": 46.4,
-          "avgGd15Delta": 761.8
+          "avgGd15Delta": 661.0
         },
         "Syndra": {
           "games": 11,
@@ -4451,7 +4451,7 @@
         "Lucian": {
           "games": 49,
           "winrate": 55.1,
-          "avgGd15Delta": 263.4
+          "avgGd15Delta": 232.2
         },
         "Yunara": {
           "games": 32,
@@ -4739,7 +4739,7 @@
         "Caitlyn": {
           "games": 18,
           "winrate": 55.6,
-          "avgGd15Delta": -1060.8
+          "avgGd15Delta": -835.0
         },
         "Kai'Sa": {
           "games": 12,
@@ -5077,7 +5077,7 @@
         "Zeri": {
           "games": 9,
           "winrate": 44.4,
-          "avgGd15Delta": -811.2
+          "avgGd15Delta": -489.0
         },
         "Sivir": {
           "games": 10,
@@ -5340,7 +5340,7 @@
         "Kalista": {
           "games": 18,
           "winrate": 44.4,
-          "avgGd15Delta": 1060.8
+          "avgGd15Delta": 835.0
         },
         "Miss Fortune": {
           "games": 24,
@@ -5454,7 +5454,7 @@
         "Jinx": {
           "games": 9,
           "winrate": 55.6,
-          "avgGd15Delta": 811.2
+          "avgGd15Delta": 489.0
         },
         "Kai'Sa": {
           "games": 12,
@@ -5551,7 +5551,7 @@
         "Ashe": {
           "games": 49,
           "winrate": 44.9,
-          "avgGd15Delta": -263.4
+          "avgGd15Delta": -232.2
         },
         "Xayah": {
           "games": 59,
@@ -6610,7 +6610,7 @@
         "Renata Glasc": {
           "games": 14,
           "winrate": 57.1,
-          "avgGd15Delta": -142.2
+          "avgGd15Delta": -210.2
         },
         "Neeko": {
           "games": 76,
@@ -6779,7 +6779,7 @@
         "Milio": {
           "games": 48,
           "winrate": 52.1,
-          "avgGd15Delta": 310.0
+          "avgGd15Delta": 287.6
         },
         "Rell": {
           "games": 12,
@@ -6836,7 +6836,7 @@
         "Bard": {
           "games": 14,
           "winrate": 42.9,
-          "avgGd15Delta": 142.2
+          "avgGd15Delta": 210.2
         },
         "Karma": {
           "games": 22,
@@ -7073,7 +7073,7 @@
         "Seraphine": {
           "games": 48,
           "winrate": 47.9,
-          "avgGd15Delta": -310.0
+          "avgGd15Delta": -287.6
         },
         "Neeko": {
           "games": 7,

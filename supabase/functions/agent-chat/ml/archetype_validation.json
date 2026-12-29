@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T16:16:05.351189+00:00",
+  "generatedAt": "2026-12-29T01:04:06.473505+00:00",
   "championsCurated": 172,
   "primaryRoleValidation": {
     "checked": 123,
@@ -184,7 +184,7 @@
           "champion": "Aurora",
           "curatedLaneBully": true,
           "empiricalLaneBully": false,
-          "vsRoleMedianGd15": 75.0,
+          "vsRoleMedianGd15": 74.1,
           "games": 738
         },
         {
@@ -219,21 +219,21 @@
           "champion": "Gnar",
           "curatedLaneBully": true,
           "empiricalLaneBully": false,
-          "vsRoleMedianGd15": 123.7,
+          "vsRoleMedianGd15": 124.5,
           "games": 642
         },
         {
           "champion": "Jinx",
           "curatedLaneBully": false,
           "empiricalLaneBully": true,
-          "vsRoleMedianGd15": 154.2,
+          "vsRoleMedianGd15": 167.9,
           "games": 132
         },
         {
           "champion": "Kalista",
           "curatedLaneBully": true,
           "empiricalLaneBully": false,
-          "vsRoleMedianGd15": 32.0,
+          "vsRoleMedianGd15": 36.3,
           "games": 316
         },
         {
@@ -254,7 +254,7 @@
           "champion": "LeBlanc",
           "curatedLaneBully": false,
           "empiricalLaneBully": true,
-          "vsRoleMedianGd15": 430.7,
+          "vsRoleMedianGd15": 426.7,
           "games": 114
         },
         {
@@ -268,7 +268,7 @@
           "champion": "Lucian",
           "curatedLaneBully": true,
           "empiricalLaneBully": false,
-          "vsRoleMedianGd15": 75.2,
+          "vsRoleMedianGd15": 76.2,
           "games": 625
         },
         {
@@ -289,7 +289,7 @@
           "champion": "Miss Fortune",
           "curatedLaneBully": true,
           "empiricalLaneBully": false,
-          "vsRoleMedianGd15": 58.9,
+          "vsRoleMedianGd15": 57.2,
           "games": 465
         },
         {
